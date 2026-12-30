@@ -1,0 +1,4 @@
+assets/omx/*.stl and the joint origins and limits in omx_il/env.py come from
+ROBOTIS-GIT/open_manipulator (branch humble, open_manipulator_x_description),
+published by ROBOTIS under the Apache License 2.0.
+The license text is in assets/omx/LICENSE. The meshes are used unmodified.

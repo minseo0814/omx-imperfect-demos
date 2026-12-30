@@ -1,0 +1,5 @@
+c22084495af531ca54ef4d54f523f77c861a6f0ad1e78fd3a09021b18f9915dc  study2/DECISIONS.md
+93c79e2a3e8d7cb98a0a0a8788b56c9918976a9553e39b5cf37d19394f84c29f  eval/eval_tasks.npy
+locked 2026-12-30 09:35
+- 2026-12-30 09:36 note: the 'Disclosed development' line says 'Four variants' but lists five (evidence gate, progress gate, median, support m=1, m=3); five is correct. Wording only, no decision changed.
+- 2026-12-30 09:39 Amendment: the magnetic grasp is replaced by a contact gripper (slide-joint fingers, friction). The Study 2 run on the magnet env was stopped with 0 finished cells, none read; files kept unread in runs_q_superseded_magnet/. Study 1 will be rerun on the same env. Methods, hypotheses and thresholds unchanged.

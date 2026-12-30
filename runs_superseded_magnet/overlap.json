@@ -1,0 +1,5 @@
+{
+ "expert_failures": 0,
+ "min_task_distance_m": 0.007708053817589338,
+ "eval_tasks_within_5mm_of_a_train_task": 0
+}

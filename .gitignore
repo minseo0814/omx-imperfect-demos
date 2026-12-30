@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+runs/*.pt
+runs/demos.pkl
+runs_superseded_grasp105/*.pt
+runs_superseded_grasp105/demos.pkl
+runs_q_models/
+runs_superseded_magnet/*.pt
+runs_superseded_magnet/demos.pkl
+runs_superseded_magnet/media/
+MJDATA.TXT
+MJMODEL.TXT

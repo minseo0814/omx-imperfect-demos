@@ -1,0 +1,25 @@
+demos ready {'expert_failures': 0, 'min_task_distance_m': 0.007708053817589338, 'eval_tasks_within_5mm_of_a_train_task': 0}
+09:46 single 30 1 5/200
+09:46 single 10 0 1/200
+09:46 single 10 1 0/200
+09:46 chunk8 30 1 157/200
+09:46 chunk8 30 0 163/200
+09:46 single 10 2 0/200
+09:46 single 30 2 2/200
+09:46 chunk8 10 0 12/200
+09:47 chunk8 10 1 24/200
+09:47 single 30 0 11/200
+09:47 chunk8 10 2 19/200
+09:51 single 100 1 2/200
+09:51 chunk8 30 2 163/200
+09:52 single 100 2 16/200
+09:52 single 300 0 4/200
+09:52 chunk8 100 2 196/200
+09:52 single 100 0 10/200
+09:52 chunk8 300 0 200/200
+09:52 chunk8 100 0 195/200
+09:52 single 300 2 6/200
+09:52 chunk8 100 1 196/200
+09:52 single 300 1 16/200
+09:53 chunk8 300 1 199/200
+09:53 chunk8 300 2 200/200
